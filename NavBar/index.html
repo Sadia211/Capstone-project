@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capstone project</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .topnav{
+            overflow: hidden;
+            background-color: ghostwhite;
+        }
+        .topnav a{
+          
+            color: black;
+            text-align: center;
+            padding: 15px 15px;
+            text-decoration: none;
+            font-size: 18px;
+
+        }
+        .topnav a:hover{
+            background-color: lightgoldenrodyellow;
+            color:orangered;
+        }
+
+   .topnav a.active{
+    background-color:  lightgoldenrodyellow;
+    color:orangered;
+   }
+
+    </style>
+</head>
+<body>
+    <!--------------Navbar-->
+    <div >
+        <div class="topnav">
+            <a class="active" href="#home">Home</a>
+            <a href="#about">About Us</a>
+              <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+        </div>
+    </div>
+    <div id="carousel">
+        <img class="myslides" src="./images.jpg" height="500px" width="100%">
+         <img class="myslides" src="./images (1).jpg" height="500px" width="100%">
+    </div>
+    <div >
+        <h1 style="font-size: 30px; text-align: center; padding: 20px; border: 2px solid black;">
+            Welcome to this website</h1>
+<div style="background-color: antiquewhite; text-align: center;padding: 20px;" >
+<p style="font-size: 30px;">Web development is the work involved in developing a website</p>
+</div>
+<!----------------Background immage-->
+
+<div style="background-image:url('./webdev.jpg') ;height: 300px;background-size: cover;">
+
+<p style="font-size: 40px; text-align: center; padding:150px">
+    Lets get introduced</p>
+
+</div>
+    
+</div>
+
+<div id="gallery" style="margin-top: 20px; margin-bottom: 20px; background-color: orangered;">
+   
+   
+    <h3 style="text-align: center; background-color: rgb(227, 185, 107); padding: 10px;">Our Gallery</h3>
+
+
+    
+<div class="gallery-images" style="display: grid; grid-template-columns: repeat(3,1fr); gap:5px; padding:20px;
+text-align: center;">
+
+    <div class="img-1">
+        <h2>First coding platform</h2>
+ <img src="./g-1.jpg" width="200px" height="200px">
+    </div>
+   
+    <div class="img-2">
+          <img src="./g-2.jpg"  width="200px" height="200px">
+    </div>
+
+  <div class="img-3">
+   <img src="./g-3.png"  width="200px" height="200px">
+ 
+  </div>
+ 
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+<div id="contact" style=" background-color: cadetblue; margin: 30px; padding: 10px; text-align: center;">
+<h2 style="padding: 10px;">Contact Us</h2>
+
+<form>
+<input type="text" placeholder="Your Name" style=" width:500px; padding:10px; border: 1px solid; margin: 10px;"><br>
+<input type="email" placeholder="Your Email" style=" width:500px; padding:10px; border: 1px solid; margin: 10px;"><br>
+<input type="text" placeholder="Your Message" style=" width:500px; padding:10px; border: 1px solid; margin: 10px; height: 200px;"><br>
+ <button type="submit" style="background-color: chocolate; padding: 10px;">Submit</button>     
+
+      
+
+</form>
+
+</div>
+
+
+
+
+
+
+
+
+<div class="footer" style="position: fixed; bottom: 0; text-align: center; width:100%;">
+
+<p>@copy all right are reserved by---</p>
+</div>
+    <script>
+        var index=0;
+        carousel();
+        function carousel(){
+            var i;
+            var x=document.getElementsByClassName('myslides');
+
+            for(i=0;i<x.length;i++){
+                x[i].style.display='none';}
+                index++;
+                if(index>x.length){
+                    index=1;
+                }
+                x[index-1].style.display='block';
+                setTimeout(carousel,2000);
+
+            
+        }
+        </script>
+</body>
+</html>
